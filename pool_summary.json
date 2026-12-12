@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T11:40:05.646819+00:00",
+  "generated_at_utc": "2026-12-12T11:32:36.121838+00:00",
   "daily_summary": [
     {
       "chain": "Cardano",
@@ -32807,64 +32807,64 @@
       "chain": "Base",
       "pool_name": "Pool 1 (Uniswap V2 Clone)",
       "date": "2026-12-11",
-      "buy_volume": 678793.5544,
-      "sell_volume": 42915.9279,
-      "buy_txns": 2,
-      "sell_txns": 2,
-      "net_volume": 635877.6265,
-      "unique_makers": 4,
-      "closing_price": 5.860509147518367e-07,
+      "buy_volume": 785488.7458,
+      "sell_volume": 104974.2421,
+      "buy_txns": 3,
+      "sell_txns": 5,
+      "net_volume": 680514.5037,
+      "unique_makers": 8,
+      "closing_price": 5.887383821733874e-07,
       "lp_add_volume": 0.0,
       "lp_adds": 0,
       "lp_remove_volume": 0.0,
       "lp_removes": 0,
       "lp_flow_unit": "LP_TOKEN",
-      "buy_volume_usd": 577.43,
-      "sell_volume_usd": 37.37,
-      "closing_price_usd": 0.00085188,
-      "quote_usd_price": 1453.5884562905474
+      "buy_volume_usd": 670.24,
+      "sell_volume_usd": 90.29,
+      "closing_price_usd": 0.00085408,
+      "quote_usd_price": 1450.691780657919
     },
     {
       "chain": "Base",
       "pool_name": "Pool 2 (Aerodrome vAMM)",
       "date": "2026-12-11",
-      "buy_volume": 2952037.9685,
-      "sell_volume": 20912.5227,
-      "buy_txns": 3,
-      "sell_txns": 3,
-      "net_volume": 2931125.4458,
-      "unique_makers": 5,
-      "closing_price": 5.849852281119662e-07,
+      "buy_volume": 3475328.0422,
+      "sell_volume": 412202.1392,
+      "buy_txns": 6,
+      "sell_txns": 16,
+      "net_volume": 3063125.9029,
+      "unique_makers": 12,
+      "closing_price": 5.88692390611917e-07,
       "lp_add_volume": 0.0,
       "lp_adds": 0,
       "lp_remove_volume": 0.0,
-      "lp_removes": 0,
+      "lp_removes": 1,
       "lp_flow_unit": "LP_TOKEN",
-      "buy_volume_usd": 2509.8,
-      "sell_volume_usd": 18.24,
-      "closing_price_usd": 0.00085035,
-      "quote_usd_price": 1453.6228232957621
+      "buy_volume_usd": 2965.39,
+      "sell_volume_usd": 356.82,
+      "closing_price_usd": 0.00085458,
+      "quote_usd_price": 1451.6587742477843
     },
     {
       "chain": "Cardano",
       "pool_name": "Minswap RISE/ADA",
       "date": "2026-12-11",
-      "buy_volume": 194576.3314,
-      "sell_volume": 1827177.0692,
-      "buy_txns": 2,
-      "sell_txns": 2,
-      "net_volume": -1632600.7377,
-      "unique_makers": 3,
-      "closing_price": 0.00620870466159802,
+      "buy_volume": 930033.3894,
+      "sell_volume": 1835348.2705,
+      "buy_txns": 8,
+      "sell_txns": 3,
+      "net_volume": -905314.8811,
+      "unique_makers": 6,
+      "closing_price": 0.006201483871578168,
       "lp_add_volume": 0.0,
       "lp_adds": 0,
       "lp_remove_volume": 0.0,
       "lp_removes": 0,
       "lp_flow_unit": "RISE",
-      "buy_volume_usd": 151.47,
-      "sell_volume_usd": 1419.79,
-      "closing_price_usd": 0.00077718,
-      "quote_usd_price": 0.12517572781190772
+      "buy_volume_usd": 720.34,
+      "sell_volume_usd": 1426.03,
+      "closing_price_usd": 0.00077616,
+      "quote_usd_price": 0.12515646653118565
     },
     {
       "chain": "Cardano",
@@ -32886,6 +32886,27 @@
       "sell_volume_usd": 46.18,
       "closing_price_usd": 0.00078032,
       "quote_usd_price": 0.12523
+    },
+    {
+      "chain": "Cardano",
+      "pool_name": "Minswap RISE/ADA",
+      "date": "2026-12-12",
+      "buy_volume": 0.0,
+      "sell_volume": 130000.0,
+      "buy_txns": 0,
+      "sell_txns": 1,
+      "net_volume": -130000.0,
+      "unique_makers": 1,
+      "closing_price": 0.006184448992307693,
+      "lp_add_volume": 0.0,
+      "lp_adds": 0,
+      "lp_remove_volume": 0.0,
+      "lp_removes": 0,
+      "lp_flow_unit": "RISE",
+      "buy_volume_usd": 0.0,
+      "sell_volume_usd": 100.79,
+      "closing_price_usd": 0.00077528,
+      "quote_usd_price": 0.12536
     }
   ],
   "reserve_daily_summary": [
@@ -45979,28 +46000,28 @@
       "chain": "Base",
       "pool_name": "Pool 1 (Uniswap V2 Clone)",
       "date": "2026-12-11",
-      "rise_balance": 20379047.75761328,
-      "other_balance": 12.237809875138904,
+      "rise_balance": 20334410.88040469,
+      "other_balance": 12.26497806740861,
       "other_asset": "WETH",
-      "price": 6.005094065578731e-07
+      "price": 6.031636785321275e-07
     },
     {
       "chain": "Base",
       "pool_name": "Pool 2 (Aerodrome vAMM)",
       "date": "2026-12-11",
-      "rise_balance": 90373131.33587888,
-      "other_balance": 54.395305386097384,
+      "rise_balance": 89700699.50909227,
+      "other_balance": 54.150400541220385,
       "other_asset": "WETH",
-      "price": 6.018968755650719e-07
+      "price": 6.036786874302087e-07
     },
     {
       "chain": "Cardano",
       "pool_name": "Minswap RISE/ADA",
       "date": "2026-12-11",
-      "rise_balance": 95893892.891434,
-      "other_balance": 586634.000827,
+      "rise_balance": 95166607.034837,
+      "other_balance": 591131.000827,
       "other_asset": "ADA",
-      "price": 0.006117532442771471
+      "price": 0.00621153805147859
     },
     {
       "chain": "Cardano",
@@ -46010,6 +46031,15 @@
       "other_balance": 64620.073462,
       "other_asset": "ADA",
       "price": 0.006214437373746484
+    },
+    {
+      "chain": "Cardano",
+      "pool_name": "Minswap RISE/ADA",
+      "date": "2026-12-12",
+      "rise_balance": 95296607.034837,
+      "other_balance": 590327.022458,
+      "other_asset": "ADA",
+      "price": 0.006194627918307708
     }
   ]
 }
