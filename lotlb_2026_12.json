@@ -3199,6 +3199,59 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T01:46:04.237672+00:00",
+      "standings": [
+        {
+          "player": "Bobbyblack#9230",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "CoyBacon#0312",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "solmas#1978",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "asTris#5558",
+          "points": 9,
+          "boards": 1
+        }
+      ],
+      "by_board": {
+        "Holocache": [
+          {
+            "player": "Bobbyblack#9230",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "asTris#5558",
+            "rank": 2,
+            "points": 9
+          }
+        ],
+        "Calido Yellow \u2014 Valkyrie F9-R": [
+          {
+            "player": "CoyBacon#0312",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Calido Purple \u2014 Valley Raceworx T1-B": [
+          {
+            "player": "solmas#1978",
+            "rank": 1,
+            "points": 10
+          }
+        ]
+      }
     }
   ],
   "movements": [
@@ -3217,6 +3270,15 @@
       "old_rank": 1,
       "new_rank": 3,
       "timestamp": "2026-12-14T19:31:32.427651+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "asTris#5558",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 3,
+      "new_rank": 4,
+      "timestamp": "2026-12-15T01:46:04.237672+00:00"
     }
   ]
 }
