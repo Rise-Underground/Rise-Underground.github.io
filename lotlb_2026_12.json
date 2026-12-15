@@ -7677,6 +7677,90 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T19:31:32.263322+00:00",
+      "standings": [
+        {
+          "player": "Iam2224#5229",
+          "points": 20,
+          "boards": 2
+        },
+        {
+          "player": "Bobbyblack#9230",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "CornholeEOh#7323",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "CoyBacon#0312",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "solmas#1978",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "asTris#5558",
+          "points": 9,
+          "boards": 1
+        }
+      ],
+      "by_board": {
+        "Holocache": [
+          {
+            "player": "Bobbyblack#9230",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "asTris#5558",
+            "rank": 2,
+            "points": 9
+          }
+        ],
+        "Aero Trails \u2014 Hub City": [
+          {
+            "player": "CornholeEOh#7323",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Calido Yellow \u2014 Valkyrie F9-R": [
+          {
+            "player": "CoyBacon#0312",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Calido Red \u2014 Bubblejett Super Phantom": [
+          {
+            "player": "Iam2224#5229",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Calido Purple \u2014 Bubblejett Sprinter 2022": [
+          {
+            "player": "Iam2224#5229",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Calido Purple \u2014 Valley Raceworx T1-B": [
+          {
+            "player": "solmas#1978",
+            "rank": 1,
+            "points": 10
+          }
+        ]
+      }
     }
   ],
   "movements": [
@@ -7749,6 +7833,42 @@
       "old_rank": 4,
       "new_rank": 5,
       "timestamp": "2026-12-15T19:16:43.339986+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Bobbyblack#9230",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 1,
+      "new_rank": 2,
+      "timestamp": "2026-12-15T19:31:32.263322+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "CoyBacon#0312",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 3,
+      "new_rank": 4,
+      "timestamp": "2026-12-15T19:31:32.263322+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Iam2224#5229",
+      "direction": "up",
+      "positions": 3,
+      "old_rank": 4,
+      "new_rank": 1,
+      "timestamp": "2026-12-15T19:31:32.263322+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "CornholeEOh#7323",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 2,
+      "new_rank": 3,
+      "timestamp": "2026-12-15T19:31:32.263322+00:00"
     }
   ]
 }
