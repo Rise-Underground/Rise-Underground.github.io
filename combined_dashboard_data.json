@@ -1,18 +1,18 @@
 {
-  "generated_at_utc": "2026-12-17T11:40:30.349727+00:00",
+  "generated_at_utc": "2026-12-18T11:48:09.288919+00:00",
   "notes": "Self-contained: computed directly from rise_ledger.db, no intermediate JSON files. Cardano (COPI+RISE merged) and Base RISE combined into one stake/reward total. Breakdown is by CHAIN only, never by token. Rewards combine staking/vault AND node rewards into one total per chain. avg_age_days is BASE-ONLY. LP staking kept separate. Migration totals from confirmed COPI-in/RISE-out event matching, both chains.",
   "summary": {
     "final_date": "2026-12-17",
-    "final_cardano_staked": 140107487.916813,
+    "final_cardano_staked": 140116283.196813,
     "final_base_staked": 185101857.696556,
-    "final_total_staked": 325209345.613369,
+    "final_total_staked": 325218140.893369,
     "final_avg_age_days": 243.3749,
-    "final_cardano_rewards": 36190154.139187,
-    "final_base_rewards": 13133826.790388,
-    "final_total_rewards": 49323980.929575,
-    "final_cardano_node_rewards": 28416035.766497,
-    "final_base_node_rewards": 5124765.08,
-    "final_total_node_rewards": 33540800.846497,
+    "final_cardano_rewards": 36333243.107277,
+    "final_base_rewards": 13212168.960388,
+    "final_total_rewards": 49545412.067665,
+    "final_cardano_node_rewards": 28552886.906497,
+    "final_base_node_rewards": 5203107.25,
+    "final_total_node_rewards": 33755994.156497,
     "lp_staking": {
       "lp_rise_weth_aero": {
         "token_symbol": "vAMM-WETH/RISE",
@@ -25,40 +25,40 @@
         "final_balance": 2533.4425553843944
       }
     },
-    "migrated_total": 792788545.600461,
-    "migrated_last_7_days": 1743373.191911,
-    "migrated_last_30_days": 3347820.809963,
-    "migrated_wallets_last_7_days": 9,
-    "migrated_wallets_last_30_days": 36,
-    "estimated_circulating_supply": 1078960385.97
+    "migrated_total": 793117030.123354,
+    "migrated_last_7_days": 1693651.714804,
+    "migrated_last_30_days": 3420505.332856,
+    "migrated_wallets_last_7_days": 10,
+    "migrated_wallets_last_30_days": 38,
+    "estimated_circulating_supply": 1083343505.21
   },
   "circulating_supply": {
-    "circulating": 1078960385.97,
-    "pct_of_supply": 0.359653,
+    "circulating": 1083343505.21,
+    "pct_of_supply": 0.361115,
     "total_supply": 3000000000,
     "by_chain": {
       "base": {
-        "wallets": 244194927.48,
+        "wallets": 247932191.34,
         "staked": 185101857.7,
-        "lp_share": 21928211.14,
-        "total": 451224996.31
+        "lp_share": 21976695.08,
+        "total": 455010744.11
       },
       "cardano": {
-        "wallets": 460503007.57,
-        "staked": 135445805.25,
-        "lp_share": 29043910.52,
-        "total": 624992723.34
+        "wallets": 461156867.33,
+        "staked": 135454600.53,
+        "lp_share": 28978212.16,
+        "total": 625589680.02
       }
     },
-    "wallets": 704697935.05,
-    "staked": 320547662.95,
-    "lp_share": 50972121.65,
+    "wallets": 709089058.67,
+    "staked": 320556458.23,
+    "lp_share": 50954907.23,
     "on_exchanges": 8425071.65,
     "unlabeled_cardano_scripts": 4.18,
-    "not_circulating": 1921039614.03,
-    "circulating_rcs": 1076217719.65,
-    "circ_daily_day": "2026-12-17",
-    "date": "2026-12-17",
+    "not_circulating": 1916656494.79,
+    "circulating_rcs": 1080600424.13,
+    "circ_daily_day": "2026-12-18",
+    "date": "2026-12-18",
     "history": [
       {
         "date": "2026-10-15",
@@ -303,6 +303,10 @@
       {
         "date": "2026-12-17",
         "circulating": 1078960385.97
+      },
+      {
+        "date": "2026-12-18",
+        "circulating": 1083343505.21
       }
     ]
   },
@@ -7641,7 +7645,11 @@
     },
     {
       "date": "2026-12-17",
-      "price": 0.00084291
+      "price": 0.00087907
+    },
+    {
+      "date": "2026-12-18",
+      "price": 0.00085643
     }
   ],
   "stake_days": [
@@ -17342,9 +17350,9 @@
     },
     {
       "date": "2026-12-17",
-      "cardano_staked": 140107487.916813,
+      "cardano_staked": 140116283.196813,
       "base_staked": 185101857.696556,
-      "total_staked": 325209345.613369,
+      "total_staked": 325218140.893369,
       "avg_age_days": 243.3749
     }
   ],
@@ -28431,11 +28439,11 @@
     },
     {
       "date": "2026-12-17",
-      "cardano_cumulative": 36190154.139187,
-      "base_cumulative": 13133826.790388,
-      "daily_claimed": 68033.89012,
-      "cumulative_claimed": 49323980.929575,
-      "rolling_7day_avg": 68386.097319
+      "cardano_cumulative": 36333243.107277,
+      "base_cumulative": 13212168.960388,
+      "daily_claimed": 289465.02821,
+      "cumulative_claimed": 49545412.067665,
+      "rolling_7day_avg": 100019.117046
     }
   ],
   "lp_staking": {
@@ -28445,7 +28453,7 @@
       "dex": "Aerodrome",
       "chain": "base",
       "first_day": "2025-11-13",
-      "last_day": "2026-12-17",
+      "last_day": "2026-12-18",
       "final_cumulative_balance": 11088.098038169306,
       "days": [
         {
@@ -30847,6 +30855,12 @@
           "daily_net_flow": 0.0,
           "rolling_7day_avg": -59.822171,
           "cumulative_balance": 11088.098038
+        },
+        {
+          "date": "2026-12-18",
+          "daily_net_flow": 0.0,
+          "rolling_7day_avg": 0.0,
+          "cumulative_balance": 11088.098038
         }
       ]
     },
@@ -30856,7 +30870,7 @@
       "dex": "Uniswap V2",
       "chain": "base",
       "first_day": "2026-03-02",
-      "last_day": "2026-12-17",
+      "last_day": "2026-12-18",
       "final_cumulative_balance": 2533.4425553843944,
       "days": [
         {
@@ -32604,6 +32618,12 @@
           "daily_net_flow": 0.0,
           "rolling_7day_avg": 0.0,
           "cumulative_balance": 2533.442555
+        },
+        {
+          "date": "2026-12-18",
+          "daily_net_flow": 0.0,
+          "rolling_7day_avg": 0.0,
+          "cumulative_balance": 2533.442555
         }
       ]
     }
@@ -32611,23 +32631,23 @@
   "migration": {
     "base": {
       "contract": "0xd4ee9f0030e0687d54d4dc6d932f10b7aa8abd1d",
-      "event_count": 1193,
-      "migrated_all_time": 337210338.52156,
-      "migrated_last_7_days": 0,
-      "migrated_last_30_days": 792133.980806
+      "event_count": 1194,
+      "migrated_all_time": 337338524.844453,
+      "migrated_last_7_days": 128186.322893,
+      "migrated_last_30_days": 664520.303699
     },
     "cardano": {
       "wallet": "addr1qy33d7r35yjxafn5hs5d7tx4nncppnuh2fhgpdyvz0yjjzelujvrnhlpvja54h2tsa0r5zvaqtfu8wx8lgeac2xpyd0qmxhz65",
-      "event_count": 2682,
-      "migrated_all_time": 455578207.078901,
-      "migrated_last_7_days": 1743373.191911,
-      "migrated_last_30_days": 2555686.829157
+      "event_count": 2683,
+      "migrated_all_time": 455778505.278901,
+      "migrated_last_7_days": 1565465.391911,
+      "migrated_last_30_days": 2755985.029157
     },
     "combined": {
-      "event_count": 3875,
-      "migrated_all_time": 792788545.600461,
-      "migrated_last_7_days": 1743373.191911,
-      "migrated_last_30_days": 3347820.809963
+      "event_count": 3877,
+      "migrated_all_time": 793117030.123354,
+      "migrated_last_7_days": 1693651.714804,
+      "migrated_last_30_days": 3420505.332856
     }
   },
   "migration_wallets": {
@@ -32924,11 +32944,11 @@
       },
       {
         "week_start": "2026-12-14",
-        "wallet_count": 7,
-        "total_migrated": 1011949.935992
+        "wallet_count": 9,
+        "total_migrated": 1340434.458885
       }
     ],
-    "wallets_last_7_days": 9,
-    "wallets_last_30_days": 36
+    "wallets_last_7_days": 10,
+    "wallets_last_30_days": 38
   }
 }
