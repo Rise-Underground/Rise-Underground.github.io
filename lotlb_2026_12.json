@@ -37345,6 +37345,47 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T09:16:50.803708+00:00",
+      "standings": [
+        {
+          "player": "Rene",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Scruffy",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Keffertjes",
+          "points": 9,
+          "boards": 1
+        }
+      ],
+      "by_board": {
+        "Holocache": [
+          {
+            "player": "Rene",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "Keffertjes",
+            "rank": 2,
+            "points": 9
+          }
+        ],
+        "Calido Yellow \u2014 Valkyrie F9-R": [
+          {
+            "player": "Scruffy",
+            "rank": 1,
+            "points": 10
+          }
+        ]
+      }
     }
   ],
   "movements": [
@@ -37478,6 +37519,22 @@
       "old_rank": 6,
       "new_rank": 7,
       "timestamp": "2026-12-18T19:46:10.433025+00:00"
+    },
+    {
+      "type": "board_takeover",
+      "board": "Holocache",
+      "loser": "Keffertjes",
+      "winner": "Rene",
+      "timestamp": "2026-12-19T09:16:50.803708+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Keffertjes",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 1,
+      "new_rank": 3,
+      "timestamp": "2026-12-19T09:16:50.803708+00:00"
     }
   ]
 }
