@@ -39477,6 +39477,57 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T22:16:13.852410+00:00",
+      "standings": [
+        {
+          "player": "KenChioz#5295",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Scruffy",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Rene",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "Keffertjes",
+          "points": 8,
+          "boards": 1
+        }
+      ],
+      "by_board": {
+        "Holocache": [
+          {
+            "player": "KenChioz#5295",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "Rene",
+            "rank": 2,
+            "points": 9
+          },
+          {
+            "player": "Keffertjes",
+            "rank": 3,
+            "points": 8
+          }
+        ],
+        "Calido Yellow \u2014 Valkyrie F9-R": [
+          {
+            "player": "Scruffy",
+            "rank": 1,
+            "points": 10
+          }
+        ]
+      }
     }
   ],
   "movements": [
@@ -39626,6 +39677,31 @@
       "old_rank": 1,
       "new_rank": 3,
       "timestamp": "2026-12-19T09:16:50.803708+00:00"
+    },
+    {
+      "type": "board_takeover",
+      "board": "Holocache",
+      "loser": "Rene",
+      "winner": "KenChioz#5295",
+      "timestamp": "2026-12-19T22:16:13.852410+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Rene",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 1,
+      "new_rank": 3,
+      "timestamp": "2026-12-19T22:16:13.852410+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Keffertjes",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 3,
+      "new_rank": 4,
+      "timestamp": "2026-12-19T22:16:13.852410+00:00"
     }
   ]
 }
