@@ -39955,6 +39955,77 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T00:16:10.881773+00:00",
+      "standings": [
+        {
+          "player": "Mr_Taylor#3316",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Scruffy",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "MasterG#1938",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "KenChioz#5295",
+          "points": 8,
+          "boards": 1
+        },
+        {
+          "player": "Rene",
+          "points": 7,
+          "boards": 1
+        },
+        {
+          "player": "Keffertjes",
+          "points": 6,
+          "boards": 1
+        }
+      ],
+      "by_board": {
+        "Holocache": [
+          {
+            "player": "Mr_Taylor#3316",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "MasterG#1938",
+            "rank": 2,
+            "points": 9
+          },
+          {
+            "player": "KenChioz#5295",
+            "rank": 3,
+            "points": 8
+          },
+          {
+            "player": "Rene",
+            "rank": 4,
+            "points": 7
+          },
+          {
+            "player": "Keffertjes",
+            "rank": 5,
+            "points": 6
+          }
+        ],
+        "Calido Yellow \u2014 Valkyrie F9-R": [
+          {
+            "player": "Scruffy",
+            "rank": 1,
+            "points": 10
+          }
+        ]
+      }
     }
   ],
   "movements": [
@@ -40163,6 +40234,49 @@
       "old_rank": 4,
       "new_rank": 5,
       "timestamp": "2026-12-19T22:31:23.687894+00:00"
+    },
+    {
+      "type": "board_takeover",
+      "board": "Holocache",
+      "loser": "MasterG#1938",
+      "winner": "Mr_Taylor#3316",
+      "timestamp": "2026-12-20T00:16:10.881773+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Rene",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 4,
+      "new_rank": 5,
+      "timestamp": "2026-12-20T00:16:10.881773+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "MasterG#1938",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 1,
+      "new_rank": 3,
+      "timestamp": "2026-12-20T00:16:10.881773+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "KenChioz#5295",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 3,
+      "new_rank": 4,
+      "timestamp": "2026-12-20T00:16:10.881773+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Keffertjes",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 5,
+      "new_rank": 6,
+      "timestamp": "2026-12-20T00:16:10.881773+00:00"
     }
   ]
 }
