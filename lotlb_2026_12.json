@@ -47777,6 +47777,183 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T14:46:18.685766+00:00",
+      "standings": [
+        {
+          "player": "oxenhouse#0246",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Skorpa#5294",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "alcapMafia#2274",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "SrdoSmutiks#1266",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Scruffy",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "crafty#7131",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "Witcher#3465",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "Oubi44#7634",
+          "points": 8,
+          "boards": 1
+        },
+        {
+          "player": "FireHawk#3706",
+          "points": 8,
+          "boards": 1
+        },
+        {
+          "player": "EntteX57#1636",
+          "points": 7,
+          "boards": 1
+        },
+        {
+          "player": "Tony_The_Brick#8725",
+          "points": 6,
+          "boards": 1
+        },
+        {
+          "player": "lolliromano#1589",
+          "points": 5,
+          "boards": 1
+        },
+        {
+          "player": "InvictusUnDCRise#2415",
+          "points": 4,
+          "boards": 1
+        },
+        {
+          "player": "Ziggles#6453",
+          "points": 3,
+          "boards": 1
+        },
+        {
+          "player": "SmashedParticle#1129",
+          "points": 2,
+          "boards": 1
+        },
+        {
+          "player": "NortonS24#2822",
+          "points": 1,
+          "boards": 1
+        }
+      ],
+      "by_board": {
+        "Holocache": [
+          {
+            "player": "oxenhouse#0246",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "crafty#7131",
+            "rank": 2,
+            "points": 9
+          },
+          {
+            "player": "Oubi44#7634",
+            "rank": 3,
+            "points": 8
+          },
+          {
+            "player": "EntteX57#1636",
+            "rank": 4,
+            "points": 7
+          },
+          {
+            "player": "Tony_The_Brick#8725",
+            "rank": 5,
+            "points": 6
+          },
+          {
+            "player": "lolliromano#1589",
+            "rank": 6,
+            "points": 5
+          },
+          {
+            "player": "InvictusUnDCRise#2415",
+            "rank": 7,
+            "points": 4
+          },
+          {
+            "player": "Ziggles#6453",
+            "rank": 8,
+            "points": 3
+          },
+          {
+            "player": "SmashedParticle#1129",
+            "rank": 9,
+            "points": 2
+          },
+          {
+            "player": "NortonS24#2822",
+            "rank": 10,
+            "points": 1
+          }
+        ],
+        "Aero Trails \u2014 Solace 3": [
+          {
+            "player": "Skorpa#5294",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Aero Trails \u2014 Hub City": [
+          {
+            "player": "alcapMafia#2274",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Calido Yellow \u2014 Bubblejett Sprinter 2022": [
+          {
+            "player": "SrdoSmutiks#1266",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Calido Yellow \u2014 Valkyrie F9-R": [
+          {
+            "player": "Scruffy",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "Witcher#3465",
+            "rank": 2,
+            "points": 9
+          },
+          {
+            "player": "FireHawk#3706",
+            "rank": 3,
+            "points": 8
+          }
+        ]
+      }
     }
   ],
   "movements": [
@@ -50482,6 +50659,49 @@
       "old_rank": 6,
       "new_rank": 8,
       "timestamp": "2026-12-20T14:31:15.613891+00:00"
+    },
+    {
+      "type": "board_takeover",
+      "board": "Holocache",
+      "loser": "Oubi44#7634",
+      "winner": "oxenhouse#0246",
+      "timestamp": "2026-12-20T14:46:18.685766+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Oubi44#7634",
+      "direction": "down",
+      "positions": 7,
+      "old_rank": 1,
+      "new_rank": 8,
+      "timestamp": "2026-12-20T14:46:18.685766+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Tony_The_Brick#8725",
+      "direction": "down",
+      "positions": 3,
+      "old_rank": 8,
+      "new_rank": 11,
+      "timestamp": "2026-12-20T14:46:18.685766+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "lolliromano#1589",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 10,
+      "new_rank": 12,
+      "timestamp": "2026-12-20T14:46:18.685766+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "EntteX57#1636",
+      "direction": "down",
+      "positions": 4,
+      "old_rank": 6,
+      "new_rank": 10,
+      "timestamp": "2026-12-20T14:46:18.685766+00:00"
     }
   ]
 }
