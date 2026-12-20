@@ -40188,6 +40188,107 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T01:01:41.909667+00:00",
+      "standings": [
+        {
+          "player": "LadyAce#8812",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Scruffy",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Goggo1#1167",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "BobZilla#8958",
+          "points": 8,
+          "boards": 1
+        },
+        {
+          "player": "Mr_Taylor#3316",
+          "points": 7,
+          "boards": 1
+        },
+        {
+          "player": "MasterG#1938",
+          "points": 6,
+          "boards": 1
+        },
+        {
+          "player": "KenChioz#5295",
+          "points": 5,
+          "boards": 1
+        },
+        {
+          "player": "Rene",
+          "points": 4,
+          "boards": 1
+        },
+        {
+          "player": "Keffertjes",
+          "points": 3,
+          "boards": 1
+        }
+      ],
+      "by_board": {
+        "Holocache": [
+          {
+            "player": "LadyAce#8812",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "Goggo1#1167",
+            "rank": 2,
+            "points": 9
+          },
+          {
+            "player": "BobZilla#8958",
+            "rank": 3,
+            "points": 8
+          },
+          {
+            "player": "Mr_Taylor#3316",
+            "rank": 4,
+            "points": 7
+          },
+          {
+            "player": "MasterG#1938",
+            "rank": 5,
+            "points": 6
+          },
+          {
+            "player": "KenChioz#5295",
+            "rank": 6,
+            "points": 5
+          },
+          {
+            "player": "Rene",
+            "rank": 7,
+            "points": 4
+          },
+          {
+            "player": "Keffertjes",
+            "rank": 8,
+            "points": 3
+          }
+        ],
+        "Calido Yellow \u2014 Valkyrie F9-R": [
+          {
+            "player": "Scruffy",
+            "rank": 1,
+            "points": 10
+          }
+        ]
+      }
     }
   ],
   "movements": [
@@ -40491,6 +40592,67 @@
       "old_rank": 3,
       "new_rank": 4,
       "timestamp": "2026-12-20T00:31:36.726236+00:00"
+    },
+    {
+      "type": "board_takeover",
+      "board": "Holocache",
+      "loser": "BobZilla#8958",
+      "winner": "LadyAce#8812",
+      "timestamp": "2026-12-20T01:01:41.909667+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "MasterG#1938",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 4,
+      "new_rank": 6,
+      "timestamp": "2026-12-20T01:01:41.909667+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Keffertjes",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 7,
+      "new_rank": 9,
+      "timestamp": "2026-12-20T01:01:41.909667+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Rene",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 6,
+      "new_rank": 8,
+      "timestamp": "2026-12-20T01:01:41.909667+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Mr_Taylor#3316",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 3,
+      "new_rank": 5,
+      "timestamp": "2026-12-20T01:01:41.909667+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "KenChioz#5295",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 5,
+      "new_rank": 7,
+      "timestamp": "2026-12-20T01:01:41.909667+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "BobZilla#8958",
+      "direction": "down",
+      "positions": 3,
+      "old_rank": 1,
+      "new_rank": 4,
+      "timestamp": "2026-12-20T01:01:41.909667+00:00"
     }
   ]
 }
