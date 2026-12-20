@@ -42820,6 +42820,132 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T06:31:10.762095+00:00",
+      "standings": [
+        {
+          "player": "FireHawk#3706",
+          "points": 14,
+          "boards": 2
+        },
+        {
+          "player": "_Rafa_#2281",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Scruffy",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Amortis#5052",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "txseppe#6613",
+          "points": 8,
+          "boards": 1
+        },
+        {
+          "player": "ADA_ACE#1799",
+          "points": 7,
+          "boards": 1
+        },
+        {
+          "player": "JETtheTANK#8291",
+          "points": 6,
+          "boards": 1
+        },
+        {
+          "player": "gloee1#2346",
+          "points": 4,
+          "boards": 1
+        },
+        {
+          "player": "Uros_Zorec#6885",
+          "points": 3,
+          "boards": 1
+        },
+        {
+          "player": "EggsAnyStyle#9687",
+          "points": 2,
+          "boards": 1
+        },
+        {
+          "player": "Mightyknighty#3585",
+          "points": 1,
+          "boards": 1
+        }
+      ],
+      "by_board": {
+        "Holocache": [
+          {
+            "player": "_Rafa_#2281",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "Amortis#5052",
+            "rank": 2,
+            "points": 9
+          },
+          {
+            "player": "txseppe#6613",
+            "rank": 3,
+            "points": 8
+          },
+          {
+            "player": "ADA_ACE#1799",
+            "rank": 4,
+            "points": 7
+          },
+          {
+            "player": "JETtheTANK#8291",
+            "rank": 5,
+            "points": 6
+          },
+          {
+            "player": "FireHawk#3706",
+            "rank": 6,
+            "points": 5
+          },
+          {
+            "player": "gloee1#2346",
+            "rank": 7,
+            "points": 4
+          },
+          {
+            "player": "Uros_Zorec#6885",
+            "rank": 8,
+            "points": 3
+          },
+          {
+            "player": "EggsAnyStyle#9687",
+            "rank": 9,
+            "points": 2
+          },
+          {
+            "player": "Mightyknighty#3585",
+            "rank": 10,
+            "points": 1
+          }
+        ],
+        "Calido Yellow \u2014 Valkyrie F9-R": [
+          {
+            "player": "Scruffy",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "FireHawk#3706",
+            "rank": 2,
+            "points": 9
+          }
+        ]
+      }
     }
   ],
   "movements": [
@@ -43922,6 +44048,85 @@
       "old_rank": 4,
       "new_rank": 6,
       "timestamp": "2026-12-20T06:16:33.364189+00:00"
+    },
+    {
+      "type": "board_takeover",
+      "board": "Holocache",
+      "loser": "Amortis#5052",
+      "winner": "_Rafa_#2281",
+      "timestamp": "2026-12-20T06:31:10.762095+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "txseppe#6613",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 4,
+      "new_rank": 5,
+      "timestamp": "2026-12-20T06:31:10.762095+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "JETtheTANK#8291",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 6,
+      "new_rank": 7,
+      "timestamp": "2026-12-20T06:31:10.762095+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "gloee1#2346",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 7,
+      "new_rank": 8,
+      "timestamp": "2026-12-20T06:31:10.762095+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Amortis#5052",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 2,
+      "new_rank": 4,
+      "timestamp": "2026-12-20T06:31:10.762095+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "EggsAnyStyle#9687",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 9,
+      "new_rank": 10,
+      "timestamp": "2026-12-20T06:31:10.762095+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "ADA_ACE#1799",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 5,
+      "new_rank": 6,
+      "timestamp": "2026-12-20T06:31:10.762095+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Mightyknighty#3585",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 10,
+      "new_rank": 11,
+      "timestamp": "2026-12-20T06:31:10.762095+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Uros_Zorec#6885",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 8,
+      "new_rank": 9,
+      "timestamp": "2026-12-20T06:31:10.762095+00:00"
     }
   ]
 }
