@@ -48322,6 +48322,190 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T15:31:08.912763+00:00",
+      "standings": [
+        {
+          "player": "EntteX57#1636",
+          "points": 13,
+          "boards": 2
+        },
+        {
+          "player": "OutisFritjof#7845",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Skorpa#5294",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "alcapMafia#2274",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "SrdoSmutiks#1266",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Witcher#3465",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "SUNMANOLO#7619",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "Scruffy",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "Sumolgy#6042",
+          "points": 8,
+          "boards": 1
+        },
+        {
+          "player": "FireHawk#3706",
+          "points": 8,
+          "boards": 1
+        },
+        {
+          "player": "Blinky#3065",
+          "points": 7,
+          "boards": 1
+        },
+        {
+          "player": "oxenhouse#0246",
+          "points": 6,
+          "boards": 1
+        },
+        {
+          "player": "crafty#7131",
+          "points": 5,
+          "boards": 1
+        },
+        {
+          "player": "Oubi44#7634",
+          "points": 4,
+          "boards": 1
+        },
+        {
+          "player": "Tony_The_Brick#8725",
+          "points": 2,
+          "boards": 1
+        },
+        {
+          "player": "lolliromano#1589",
+          "points": 1,
+          "boards": 1
+        }
+      ],
+      "by_board": {
+        "Holocache": [
+          {
+            "player": "OutisFritjof#7845",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "SUNMANOLO#7619",
+            "rank": 2,
+            "points": 9
+          },
+          {
+            "player": "Sumolgy#6042",
+            "rank": 3,
+            "points": 8
+          },
+          {
+            "player": "Blinky#3065",
+            "rank": 4,
+            "points": 7
+          },
+          {
+            "player": "oxenhouse#0246",
+            "rank": 5,
+            "points": 6
+          },
+          {
+            "player": "crafty#7131",
+            "rank": 6,
+            "points": 5
+          },
+          {
+            "player": "Oubi44#7634",
+            "rank": 7,
+            "points": 4
+          },
+          {
+            "player": "EntteX57#1636",
+            "rank": 8,
+            "points": 3
+          },
+          {
+            "player": "Tony_The_Brick#8725",
+            "rank": 9,
+            "points": 2
+          },
+          {
+            "player": "lolliromano#1589",
+            "rank": 10,
+            "points": 1
+          }
+        ],
+        "Aero Trails \u2014 Solace 3": [
+          {
+            "player": "Skorpa#5294",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Aero Trails \u2014 Hub City": [
+          {
+            "player": "alcapMafia#2274",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Calido Yellow \u2014 Bubblejett Sprinter 2022": [
+          {
+            "player": "SrdoSmutiks#1266",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Calido Yellow \u2014 Bubblejett Sprinter OG Custom 2022": [
+          {
+            "player": "EntteX57#1636",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Calido Yellow \u2014 Valkyrie F9-R": [
+          {
+            "player": "Witcher#3465",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "Scruffy",
+            "rank": 2,
+            "points": 9
+          },
+          {
+            "player": "FireHawk#3706",
+            "rank": 3,
+            "points": 8
+          }
+        ]
+      }
     }
   ],
   "movements": [
@@ -51201,6 +51385,65 @@
       "old_rank": 2,
       "new_rank": 9,
       "timestamp": "2026-12-20T15:16:34.846652+00:00"
+    },
+    {
+      "type": "board_takeover",
+      "board": "Holocache",
+      "loser": "SUNMANOLO#7619",
+      "winner": "OutisFritjof#7845",
+      "timestamp": "2026-12-20T15:31:08.912763+00:00"
+    },
+    {
+      "type": "board_takeover",
+      "board": "Calido Yellow \u2014 Valkyrie F9-R",
+      "loser": "Scruffy",
+      "winner": "Witcher#3465",
+      "timestamp": "2026-12-20T15:31:08.912763+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "SUNMANOLO#7619",
+      "direction": "down",
+      "positions": 5,
+      "old_rank": 2,
+      "new_rank": 7,
+      "timestamp": "2026-12-20T15:31:08.912763+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Witcher#3465",
+      "direction": "up",
+      "positions": 2,
+      "old_rank": 8,
+      "new_rank": 6,
+      "timestamp": "2026-12-20T15:31:08.912763+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Scruffy",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 6,
+      "new_rank": 8,
+      "timestamp": "2026-12-20T15:31:08.912763+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Sumolgy#6042",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 7,
+      "new_rank": 9,
+      "timestamp": "2026-12-20T15:31:08.912763+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Blinky#3065",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 9,
+      "new_rank": 11,
+      "timestamp": "2026-12-20T15:31:08.912763+00:00"
     }
   ]
 }
