@@ -43717,6 +43717,144 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T08:16:29.286595+00:00",
+      "standings": [
+        {
+          "player": "SrdoSmutiks#1266",
+          "points": 18,
+          "boards": 2
+        },
+        {
+          "player": "Witcher#3465",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Scruffy",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "djmoose#8190",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "FireHawk#3706",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "BlueLeader#8253",
+          "points": 7,
+          "boards": 1
+        },
+        {
+          "player": "(M)_Kukuruzbauer#1930",
+          "points": 6,
+          "boards": 1
+        },
+        {
+          "player": "pacman76#2025",
+          "points": 5,
+          "boards": 1
+        },
+        {
+          "player": "DrAlkhatib#2300",
+          "points": 4,
+          "boards": 1
+        },
+        {
+          "player": "Pho3nix#9022",
+          "points": 3,
+          "boards": 1
+        },
+        {
+          "player": "_Rafa_#2281",
+          "points": 2,
+          "boards": 1
+        },
+        {
+          "player": "Amortis#5052",
+          "points": 1,
+          "boards": 1
+        }
+      ],
+      "by_board": {
+        "Holocache": [
+          {
+            "player": "Witcher#3465",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "djmoose#8190",
+            "rank": 2,
+            "points": 9
+          },
+          {
+            "player": "SrdoSmutiks#1266",
+            "rank": 3,
+            "points": 8
+          },
+          {
+            "player": "BlueLeader#8253",
+            "rank": 4,
+            "points": 7
+          },
+          {
+            "player": "(M)_Kukuruzbauer#1930",
+            "rank": 5,
+            "points": 6
+          },
+          {
+            "player": "pacman76#2025",
+            "rank": 6,
+            "points": 5
+          },
+          {
+            "player": "DrAlkhatib#2300",
+            "rank": 7,
+            "points": 4
+          },
+          {
+            "player": "Pho3nix#9022",
+            "rank": 8,
+            "points": 3
+          },
+          {
+            "player": "_Rafa_#2281",
+            "rank": 9,
+            "points": 2
+          },
+          {
+            "player": "Amortis#5052",
+            "rank": 10,
+            "points": 1
+          }
+        ],
+        "Calido Yellow \u2014 Bubblejett Sprinter 2022": [
+          {
+            "player": "SrdoSmutiks#1266",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Calido Yellow \u2014 Valkyrie F9-R": [
+          {
+            "player": "Scruffy",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "FireHawk#3706",
+            "rank": 2,
+            "points": 9
+          }
+        ]
+      }
     }
   ],
   "movements": [
@@ -45223,6 +45361,103 @@
       "old_rank": 10,
       "new_rank": 11,
       "timestamp": "2026-12-20T07:46:05.664736+00:00"
+    },
+    {
+      "type": "board_takeover",
+      "board": "Holocache",
+      "loser": "djmoose#8190",
+      "winner": "Witcher#3465",
+      "timestamp": "2026-12-20T08:16:29.286595+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "SrdoSmutiks#1266",
+      "direction": "up",
+      "positions": 2,
+      "old_rank": 3,
+      "new_rank": 1,
+      "timestamp": "2026-12-20T08:16:29.286595+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "FireHawk#3706",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 4,
+      "new_rank": 5,
+      "timestamp": "2026-12-20T08:16:29.286595+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "DrAlkhatib#2300",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 8,
+      "new_rank": 9,
+      "timestamp": "2026-12-20T08:16:29.286595+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "BlueLeader#8253",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 5,
+      "new_rank": 6,
+      "timestamp": "2026-12-20T08:16:29.286595+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "(M)_Kukuruzbauer#1930",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 6,
+      "new_rank": 7,
+      "timestamp": "2026-12-20T08:16:29.286595+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Scruffy",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 2,
+      "new_rank": 3,
+      "timestamp": "2026-12-20T08:16:29.286595+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "djmoose#8190",
+      "direction": "down",
+      "positions": 3,
+      "old_rank": 1,
+      "new_rank": 4,
+      "timestamp": "2026-12-20T08:16:29.286595+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "_Rafa_#2281",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 10,
+      "new_rank": 11,
+      "timestamp": "2026-12-20T08:16:29.286595+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "pacman76#2025",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 7,
+      "new_rank": 8,
+      "timestamp": "2026-12-20T08:16:29.286595+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Pho3nix#9022",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 9,
+      "new_rank": 10,
+      "timestamp": "2026-12-20T08:16:29.286595+00:00"
     }
   ]
 }
