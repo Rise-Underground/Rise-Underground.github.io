@@ -52116,6 +52116,224 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T20:02:02.466451+00:00",
+      "standings": [
+        {
+          "player": "Witcher#3465",
+          "points": 20,
+          "boards": 2
+        },
+        {
+          "player": "ShoNuFF18#0220",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Ford96#9395",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Skorpa#5294",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "alcapMafia#2274",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "SrdoSmutiks#1266",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "EntteX57#1636",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Zsolesz#7925",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "Sumolgy#6042",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "Scruffy",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "Capricorn#2654",
+          "points": 8,
+          "boards": 1
+        },
+        {
+          "player": "FireHawk#3706",
+          "points": 8,
+          "boards": 1
+        },
+        {
+          "player": "CoyBacon#0312",
+          "points": 7,
+          "boards": 1
+        },
+        {
+          "player": "FreshtoDeath#4359",
+          "points": 6,
+          "boards": 1
+        },
+        {
+          "player": "ShadowBear#2421",
+          "points": 5,
+          "boards": 1
+        },
+        {
+          "player": "Lofty.#7493",
+          "points": 4,
+          "boards": 1
+        },
+        {
+          "player": "Wynn83#6824",
+          "points": 3,
+          "boards": 1
+        },
+        {
+          "player": "JamNPeppa#3278",
+          "points": 2,
+          "boards": 1
+        },
+        {
+          "player": "Viceroy_Ash#9321",
+          "points": 1,
+          "boards": 1
+        }
+      ],
+      "by_board": {
+        "Holocache": [
+          {
+            "player": "ShoNuFF18#0220",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "Zsolesz#7925",
+            "rank": 2,
+            "points": 9
+          },
+          {
+            "player": "Capricorn#2654",
+            "rank": 3,
+            "points": 8
+          },
+          {
+            "player": "CoyBacon#0312",
+            "rank": 4,
+            "points": 7
+          },
+          {
+            "player": "FreshtoDeath#4359",
+            "rank": 5,
+            "points": 6
+          },
+          {
+            "player": "ShadowBear#2421",
+            "rank": 6,
+            "points": 5
+          },
+          {
+            "player": "Lofty.#7493",
+            "rank": 7,
+            "points": 4
+          },
+          {
+            "player": "Wynn83#6824",
+            "rank": 8,
+            "points": 3
+          },
+          {
+            "player": "JamNPeppa#3278",
+            "rank": 9,
+            "points": 2
+          },
+          {
+            "player": "Viceroy_Ash#9321",
+            "rank": 10,
+            "points": 1
+          }
+        ],
+        "Aero Trails \u2014 Calido": [
+          {
+            "player": "Ford96#9395",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Aero Trails \u2014 Solace 3": [
+          {
+            "player": "Skorpa#5294",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Aero Trails \u2014 Pavilion": [
+          {
+            "player": "Witcher#3465",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "Sumolgy#6042",
+            "rank": 2,
+            "points": 9
+          }
+        ],
+        "Aero Trails \u2014 Hub City": [
+          {
+            "player": "alcapMafia#2274",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Calido Yellow \u2014 Bubblejett Sprinter 2022": [
+          {
+            "player": "SrdoSmutiks#1266",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Calido Yellow \u2014 Bubblejett Sprinter OG Custom 2022": [
+          {
+            "player": "EntteX57#1636",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Calido Yellow \u2014 Valkyrie F9-R": [
+          {
+            "player": "Witcher#3465",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "Scruffy",
+            "rank": 2,
+            "points": 9
+          },
+          {
+            "player": "FireHawk#3706",
+            "rank": 3,
+            "points": 8
+          }
+        ]
+      }
     }
   ],
   "movements": [
@@ -55423,6 +55641,31 @@
       "old_rank": 2,
       "new_rank": 8,
       "timestamp": "2026-12-20T19:46:07.349822+00:00"
+    },
+    {
+      "type": "board_takeover",
+      "board": "Holocache",
+      "loser": "Capricorn#2654",
+      "winner": "ShoNuFF18#0220",
+      "timestamp": "2026-12-20T20:02:02.466451+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "CoyBacon#0312",
+      "direction": "down",
+      "positions": 5,
+      "old_rank": 8,
+      "new_rank": 13,
+      "timestamp": "2026-12-20T20:02:02.466451+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Capricorn#2654",
+      "direction": "down",
+      "positions": 9,
+      "old_rank": 2,
+      "new_rank": 11,
+      "timestamp": "2026-12-20T20:02:02.466451+00:00"
     }
   ]
 }
