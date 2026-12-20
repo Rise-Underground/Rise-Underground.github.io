@@ -45305,6 +45305,159 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T11:01:22.667298+00:00",
+      "standings": [
+        {
+          "player": "DonLuciano#2810",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "SrdoSmutiks#1266",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Scruffy",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Skorpa#5294",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "Witcher#3465",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "Moonman#3185",
+          "points": 8,
+          "boards": 1
+        },
+        {
+          "player": "FireHawk#3706",
+          "points": 8,
+          "boards": 1
+        },
+        {
+          "player": "Prit77#0952",
+          "points": 7,
+          "boards": 1
+        },
+        {
+          "player": "SnuSnu_Knights#3236",
+          "points": 6,
+          "boards": 1
+        },
+        {
+          "player": "alcapMafia#2274",
+          "points": 5,
+          "boards": 1
+        },
+        {
+          "player": "lokislt#6209",
+          "points": 4,
+          "boards": 1
+        },
+        {
+          "player": "ginger#1379",
+          "points": 3,
+          "boards": 1
+        },
+        {
+          "player": "s3yu90#4979",
+          "points": 2,
+          "boards": 1
+        },
+        {
+          "player": "cornbred#4053",
+          "points": 1,
+          "boards": 1
+        }
+      ],
+      "by_board": {
+        "Holocache": [
+          {
+            "player": "DonLuciano#2810",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "Skorpa#5294",
+            "rank": 2,
+            "points": 9
+          },
+          {
+            "player": "Moonman#3185",
+            "rank": 3,
+            "points": 8
+          },
+          {
+            "player": "Prit77#0952",
+            "rank": 4,
+            "points": 7
+          },
+          {
+            "player": "SnuSnu_Knights#3236",
+            "rank": 5,
+            "points": 6
+          },
+          {
+            "player": "alcapMafia#2274",
+            "rank": 6,
+            "points": 5
+          },
+          {
+            "player": "lokislt#6209",
+            "rank": 7,
+            "points": 4
+          },
+          {
+            "player": "ginger#1379",
+            "rank": 8,
+            "points": 3
+          },
+          {
+            "player": "s3yu90#4979",
+            "rank": 9,
+            "points": 2
+          },
+          {
+            "player": "cornbred#4053",
+            "rank": 10,
+            "points": 1
+          }
+        ],
+        "Calido Yellow \u2014 Bubblejett Sprinter 2022": [
+          {
+            "player": "SrdoSmutiks#1266",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Calido Yellow \u2014 Valkyrie F9-R": [
+          {
+            "player": "Scruffy",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "Witcher#3465",
+            "rank": 2,
+            "points": 9
+          },
+          {
+            "player": "FireHawk#3706",
+            "rank": 3,
+            "points": 8
+          }
+        ]
+      }
     }
   ],
   "movements": [
@@ -47346,6 +47499,67 @@
       "old_rank": 8,
       "new_rank": 9,
       "timestamp": "2026-12-20T10:31:24.457194+00:00"
+    },
+    {
+      "type": "board_takeover",
+      "board": "Holocache",
+      "loser": "Skorpa#5294",
+      "winner": "DonLuciano#2810",
+      "timestamp": "2026-12-20T11:01:22.667298+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Prit77#0952",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 6,
+      "new_rank": 8,
+      "timestamp": "2026-12-20T11:01:22.667298+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Skorpa#5294",
+      "direction": "down",
+      "positions": 3,
+      "old_rank": 1,
+      "new_rank": 4,
+      "timestamp": "2026-12-20T11:01:22.667298+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "lokislt#6209",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 10,
+      "new_rank": 11,
+      "timestamp": "2026-12-20T11:01:22.667298+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Moonman#3185",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 4,
+      "new_rank": 6,
+      "timestamp": "2026-12-20T11:01:22.667298+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "SnuSnu_Knights#3236",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 8,
+      "new_rank": 9,
+      "timestamp": "2026-12-20T11:01:22.667298+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "alcapMafia#2274",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 9,
+      "new_rank": 10,
+      "timestamp": "2026-12-20T11:01:22.667298+00:00"
     }
   ]
 }
