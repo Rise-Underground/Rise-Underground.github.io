@@ -49510,6 +49510,214 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T17:01:21.163010+00:00",
+      "standings": [
+        {
+          "player": "Witcher#3465",
+          "points": 20,
+          "boards": 2
+        },
+        {
+          "player": "Universalus#1760",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Ford96#9395",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Skorpa#5294",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "alcapMafia#2274",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "SrdoSmutiks#1266",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "EntteX57#1636",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "RiverViewCrypto#6487",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "Scruffy",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "DarkWolf#7196",
+          "points": 8,
+          "boards": 1
+        },
+        {
+          "player": "FireHawk#3706",
+          "points": 8,
+          "boards": 1
+        },
+        {
+          "player": "Maschine#9300",
+          "points": 7,
+          "boards": 1
+        },
+        {
+          "player": "Ray.Racer-KG#2740",
+          "points": 6,
+          "boards": 1
+        },
+        {
+          "player": "Iam2224#5229",
+          "points": 5,
+          "boards": 1
+        },
+        {
+          "player": "MSPDriver#3454",
+          "points": 4,
+          "boards": 1
+        },
+        {
+          "player": "SunnyvaleKid#0926",
+          "points": 3,
+          "boards": 1
+        },
+        {
+          "player": "OutisFritjof#7845",
+          "points": 2,
+          "boards": 1
+        },
+        {
+          "player": "SUNMANOLO#7619",
+          "points": 1,
+          "boards": 1
+        }
+      ],
+      "by_board": {
+        "Holocache": [
+          {
+            "player": "Universalus#1760",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "RiverViewCrypto#6487",
+            "rank": 2,
+            "points": 9
+          },
+          {
+            "player": "DarkWolf#7196",
+            "rank": 3,
+            "points": 8
+          },
+          {
+            "player": "Maschine#9300",
+            "rank": 4,
+            "points": 7
+          },
+          {
+            "player": "Ray.Racer-KG#2740",
+            "rank": 5,
+            "points": 6
+          },
+          {
+            "player": "Iam2224#5229",
+            "rank": 6,
+            "points": 5
+          },
+          {
+            "player": "MSPDriver#3454",
+            "rank": 7,
+            "points": 4
+          },
+          {
+            "player": "SunnyvaleKid#0926",
+            "rank": 8,
+            "points": 3
+          },
+          {
+            "player": "OutisFritjof#7845",
+            "rank": 9,
+            "points": 2
+          },
+          {
+            "player": "SUNMANOLO#7619",
+            "rank": 10,
+            "points": 1
+          }
+        ],
+        "Aero Trails \u2014 Calido": [
+          {
+            "player": "Ford96#9395",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Aero Trails \u2014 Solace 3": [
+          {
+            "player": "Skorpa#5294",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Aero Trails \u2014 Pavilion": [
+          {
+            "player": "Witcher#3465",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Aero Trails \u2014 Hub City": [
+          {
+            "player": "alcapMafia#2274",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Calido Yellow \u2014 Bubblejett Sprinter 2022": [
+          {
+            "player": "SrdoSmutiks#1266",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Calido Yellow \u2014 Bubblejett Sprinter OG Custom 2022": [
+          {
+            "player": "EntteX57#1636",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Calido Yellow \u2014 Valkyrie F9-R": [
+          {
+            "player": "Witcher#3465",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "Scruffy",
+            "rank": 2,
+            "points": 9
+          },
+          {
+            "player": "FireHawk#3706",
+            "rank": 3,
+            "points": 8
+          }
+        ]
+      }
     }
   ],
   "movements": [
@@ -52640,6 +52848,40 @@
       "old_rank": 8,
       "new_rank": 12,
       "timestamp": "2026-12-20T16:31:08.326421+00:00"
+    },
+    {
+      "type": "board_takeover",
+      "board": "Holocache",
+      "loser": "RiverViewCrypto#6487",
+      "winner": "Universalus#1760",
+      "timestamp": "2026-12-20T17:01:21.163010+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "RiverViewCrypto#6487",
+      "direction": "down",
+      "positions": 6,
+      "old_rank": 2,
+      "new_rank": 8,
+      "timestamp": "2026-12-20T17:01:21.163010+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Maschine#9300",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 10,
+      "new_rank": 12,
+      "timestamp": "2026-12-20T17:01:21.163010+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "DarkWolf#7196",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 8,
+      "new_rank": 10,
+      "timestamp": "2026-12-20T17:01:21.163010+00:00"
     }
   ]
 }
