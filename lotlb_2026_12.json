@@ -44269,6 +44269,149 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T09:16:08.266124+00:00",
+      "standings": [
+        {
+          "player": "Witcher#3465",
+          "points": 14,
+          "boards": 2
+        },
+        {
+          "player": "SrdoSmutiks#1266",
+          "points": 13,
+          "boards": 2
+        },
+        {
+          "player": "ginger#1379",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Scruffy",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "s3yu90#4979",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "cornbred#4053",
+          "points": 8,
+          "boards": 1
+        },
+        {
+          "player": "FireHawk#3706",
+          "points": 8,
+          "boards": 1
+        },
+        {
+          "player": "ReconMonk#4278",
+          "points": 7,
+          "boards": 1
+        },
+        {
+          "player": "Mr.Kalns#1871",
+          "points": 6,
+          "boards": 1
+        },
+        {
+          "player": "djmoose#8190",
+          "points": 4,
+          "boards": 1
+        },
+        {
+          "player": "BlueLeader#8253",
+          "points": 2,
+          "boards": 1
+        },
+        {
+          "player": "(M)_Kukuruzbauer#1930",
+          "points": 1,
+          "boards": 1
+        }
+      ],
+      "by_board": {
+        "Holocache": [
+          {
+            "player": "ginger#1379",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "s3yu90#4979",
+            "rank": 2,
+            "points": 9
+          },
+          {
+            "player": "cornbred#4053",
+            "rank": 3,
+            "points": 8
+          },
+          {
+            "player": "ReconMonk#4278",
+            "rank": 4,
+            "points": 7
+          },
+          {
+            "player": "Mr.Kalns#1871",
+            "rank": 5,
+            "points": 6
+          },
+          {
+            "player": "Witcher#3465",
+            "rank": 6,
+            "points": 5
+          },
+          {
+            "player": "djmoose#8190",
+            "rank": 7,
+            "points": 4
+          },
+          {
+            "player": "SrdoSmutiks#1266",
+            "rank": 8,
+            "points": 3
+          },
+          {
+            "player": "BlueLeader#8253",
+            "rank": 9,
+            "points": 2
+          },
+          {
+            "player": "(M)_Kukuruzbauer#1930",
+            "rank": 10,
+            "points": 1
+          }
+        ],
+        "Calido Yellow \u2014 Bubblejett Sprinter 2022": [
+          {
+            "player": "SrdoSmutiks#1266",
+            "rank": 1,
+            "points": 10
+          }
+        ],
+        "Calido Yellow \u2014 Valkyrie F9-R": [
+          {
+            "player": "Scruffy",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "Witcher#3465",
+            "rank": 2,
+            "points": 9
+          },
+          {
+            "player": "FireHawk#3706",
+            "rank": 3,
+            "points": 8
+          }
+        ]
+      }
     }
   ],
   "movements": [
@@ -45933,6 +46076,103 @@
       "old_rank": 9,
       "new_rank": 12,
       "timestamp": "2026-12-20T08:31:31.123421+00:00"
+    },
+    {
+      "type": "board_takeover",
+      "board": "Holocache",
+      "loser": "cornbred#4053",
+      "winner": "ginger#1379",
+      "timestamp": "2026-12-20T09:16:08.266124+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Scruffy",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 3,
+      "new_rank": 4,
+      "timestamp": "2026-12-20T09:16:08.266124+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Witcher#3465",
+      "direction": "up",
+      "positions": 6,
+      "old_rank": 7,
+      "new_rank": 1,
+      "timestamp": "2026-12-20T09:16:08.266124+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "djmoose#8190",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 8,
+      "new_rank": 10,
+      "timestamp": "2026-12-20T09:16:08.266124+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "FireHawk#3706",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 5,
+      "new_rank": 7,
+      "timestamp": "2026-12-20T09:16:08.266124+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "(M)_Kukuruzbauer#1930",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 10,
+      "new_rank": 12,
+      "timestamp": "2026-12-20T09:16:08.266124+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "cornbred#4053",
+      "direction": "down",
+      "positions": 4,
+      "old_rank": 2,
+      "new_rank": 6,
+      "timestamp": "2026-12-20T09:16:08.266124+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "ReconMonk#4278",
+      "direction": "down",
+      "positions": 4,
+      "old_rank": 4,
+      "new_rank": 8,
+      "timestamp": "2026-12-20T09:16:08.266124+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "BlueLeader#8253",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 9,
+      "new_rank": 11,
+      "timestamp": "2026-12-20T09:16:08.266124+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Mr.Kalns#1871",
+      "direction": "down",
+      "positions": 3,
+      "old_rank": 6,
+      "new_rank": 9,
+      "timestamp": "2026-12-20T09:16:08.266124+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "SrdoSmutiks#1266",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 1,
+      "new_rank": 2,
+      "timestamp": "2026-12-20T09:16:08.266124+00:00"
     }
   ]
 }
