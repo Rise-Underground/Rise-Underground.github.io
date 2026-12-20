@@ -40026,6 +40026,87 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T00:31:36.726236+00:00",
+      "standings": [
+        {
+          "player": "BobZilla#8958",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Scruffy",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Mr_Taylor#3316",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "MasterG#1938",
+          "points": 8,
+          "boards": 1
+        },
+        {
+          "player": "KenChioz#5295",
+          "points": 7,
+          "boards": 1
+        },
+        {
+          "player": "Rene",
+          "points": 6,
+          "boards": 1
+        },
+        {
+          "player": "Keffertjes",
+          "points": 5,
+          "boards": 1
+        }
+      ],
+      "by_board": {
+        "Holocache": [
+          {
+            "player": "BobZilla#8958",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "Mr_Taylor#3316",
+            "rank": 2,
+            "points": 9
+          },
+          {
+            "player": "MasterG#1938",
+            "rank": 3,
+            "points": 8
+          },
+          {
+            "player": "KenChioz#5295",
+            "rank": 4,
+            "points": 7
+          },
+          {
+            "player": "Rene",
+            "rank": 5,
+            "points": 6
+          },
+          {
+            "player": "Keffertjes",
+            "rank": 6,
+            "points": 5
+          }
+        ],
+        "Calido Yellow \u2014 Valkyrie F9-R": [
+          {
+            "player": "Scruffy",
+            "rank": 1,
+            "points": 10
+          }
+        ]
+      }
     }
   ],
   "movements": [
@@ -40277,6 +40358,58 @@
       "old_rank": 5,
       "new_rank": 6,
       "timestamp": "2026-12-20T00:16:10.881773+00:00"
+    },
+    {
+      "type": "board_takeover",
+      "board": "Holocache",
+      "loser": "Mr_Taylor#3316",
+      "winner": "BobZilla#8958",
+      "timestamp": "2026-12-20T00:31:36.726236+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Rene",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 5,
+      "new_rank": 6,
+      "timestamp": "2026-12-20T00:31:36.726236+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Keffertjes",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 6,
+      "new_rank": 7,
+      "timestamp": "2026-12-20T00:31:36.726236+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "KenChioz#5295",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 4,
+      "new_rank": 5,
+      "timestamp": "2026-12-20T00:31:36.726236+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Mr_Taylor#3316",
+      "direction": "down",
+      "positions": 2,
+      "old_rank": 1,
+      "new_rank": 3,
+      "timestamp": "2026-12-20T00:31:36.726236+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "MasterG#1938",
+      "direction": "down",
+      "positions": 1,
+      "old_rank": 3,
+      "new_rank": 4,
+      "timestamp": "2026-12-20T00:31:36.726236+00:00"
     }
   ]
 }
