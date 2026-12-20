@@ -41096,6 +41096,127 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T03:02:11.256440+00:00",
+      "standings": [
+        {
+          "player": "EggsAnyStyle#9687",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Scruffy",
+          "points": 10,
+          "boards": 1
+        },
+        {
+          "player": "Mightyknighty#3585",
+          "points": 9,
+          "boards": 1
+        },
+        {
+          "player": "RevanX#4475",
+          "points": 8,
+          "boards": 1
+        },
+        {
+          "player": "JaxxCorntastic#7896",
+          "points": 7,
+          "boards": 1
+        },
+        {
+          "player": "Touchet#8851",
+          "points": 6,
+          "boards": 1
+        },
+        {
+          "player": "LadyAce#8812",
+          "points": 5,
+          "boards": 1
+        },
+        {
+          "player": "Goggo1#1167",
+          "points": 4,
+          "boards": 1
+        },
+        {
+          "player": "BobZilla#8958",
+          "points": 3,
+          "boards": 1
+        },
+        {
+          "player": "Mr_Taylor#3316",
+          "points": 2,
+          "boards": 1
+        },
+        {
+          "player": "MasterG#1938",
+          "points": 1,
+          "boards": 1
+        }
+      ],
+      "by_board": {
+        "Holocache": [
+          {
+            "player": "EggsAnyStyle#9687",
+            "rank": 1,
+            "points": 10
+          },
+          {
+            "player": "Mightyknighty#3585",
+            "rank": 2,
+            "points": 9
+          },
+          {
+            "player": "RevanX#4475",
+            "rank": 3,
+            "points": 8
+          },
+          {
+            "player": "JaxxCorntastic#7896",
+            "rank": 4,
+            "points": 7
+          },
+          {
+            "player": "Touchet#8851",
+            "rank": 5,
+            "points": 6
+          },
+          {
+            "player": "LadyAce#8812",
+            "rank": 6,
+            "points": 5
+          },
+          {
+            "player": "Goggo1#1167",
+            "rank": 7,
+            "points": 4
+          },
+          {
+            "player": "BobZilla#8958",
+            "rank": 8,
+            "points": 3
+          },
+          {
+            "player": "Mr_Taylor#3316",
+            "rank": 9,
+            "points": 2
+          },
+          {
+            "player": "MasterG#1938",
+            "rank": 10,
+            "points": 1
+          }
+        ],
+        "Calido Yellow \u2014 Valkyrie F9-R": [
+          {
+            "player": "Scruffy",
+            "rank": 1,
+            "points": 10
+          }
+        ]
+      }
     }
   ],
   "movements": [
@@ -41627,6 +41748,76 @@
       "old_rank": 7,
       "new_rank": 8,
       "timestamp": "2026-12-20T02:01:12.374248+00:00"
+    },
+    {
+      "type": "board_takeover",
+      "board": "Holocache",
+      "loser": "JaxxCorntastic#7896",
+      "winner": "EggsAnyStyle#9687",
+      "timestamp": "2026-12-20T03:02:11.256440+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "LadyAce#8812",
+      "direction": "down",
+      "positions": 3,
+      "old_rank": 4,
+      "new_rank": 7,
+      "timestamp": "2026-12-20T03:02:11.256440+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "JaxxCorntastic#7896",
+      "direction": "down",
+      "positions": 4,
+      "old_rank": 1,
+      "new_rank": 5,
+      "timestamp": "2026-12-20T03:02:11.256440+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Mr_Taylor#3316",
+      "direction": "down",
+      "positions": 3,
+      "old_rank": 7,
+      "new_rank": 10,
+      "timestamp": "2026-12-20T03:02:11.256440+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Touchet#8851",
+      "direction": "down",
+      "positions": 3,
+      "old_rank": 3,
+      "new_rank": 6,
+      "timestamp": "2026-12-20T03:02:11.256440+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "MasterG#1938",
+      "direction": "down",
+      "positions": 3,
+      "old_rank": 8,
+      "new_rank": 11,
+      "timestamp": "2026-12-20T03:02:11.256440+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "BobZilla#8958",
+      "direction": "down",
+      "positions": 3,
+      "old_rank": 6,
+      "new_rank": 9,
+      "timestamp": "2026-12-20T03:02:11.256440+00:00"
+    },
+    {
+      "type": "aggregate_move",
+      "player": "Goggo1#1167",
+      "direction": "down",
+      "positions": 3,
+      "old_rank": 5,
+      "new_rank": 8,
+      "timestamp": "2026-12-20T03:02:11.256440+00:00"
     }
   ]
 }
